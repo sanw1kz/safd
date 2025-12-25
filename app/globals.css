@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 255, 255, 255;
+  --background-start-rgb: 0, 0, 0;
+  --background-end-rgb: 0, 0, 0;
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: #050505;
+}
+
+/* Снег */
+.snowflake {
+  position: fixed;
+  top: -10vh;
+  z-index: 0;
+  user-select: none;
+  pointer-events: none;
+}
